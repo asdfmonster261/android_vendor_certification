@@ -1,16 +1,16 @@
 {
     "MANUFACTURER": "Google",
     "MODEL": "Pixel 11 Pro Fold",
-    "FINGERPRINT": "google/yogi/yogi:17/CP4A.261105.040.D1/16731845:user/release-keys",
+    "FINGERPRINT": "google/yogi/yogi:17/CP4A.261205.008.B2/16937301:user/release-keys",
     "BRAND": "google",
     "PRODUCT": "yogi",
     "DEVICE": "yogi",
     "HARDWARE": "yogi",
     "VERSION.RELEASE": "17",
-    "ID": "CP4A.261105.040.D1",
-    "VERSION.INCREMENTAL": "16731845",
+    "ID": "CP4A.261205.008.B2",
+    "VERSION.INCREMENTAL": "16937301",
     "TYPE": "user",
     "TAGS": "release-keys",
-    "VERSION.SECURITY_PATCH": "2026-11-05",
+    "VERSION.SECURITY_PATCH": "2026-12-05",
     "VERSION.DEVICE_INITIAL_SDK_INT": "37"
 }
